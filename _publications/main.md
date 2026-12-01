@@ -8,12 +8,16 @@ redirect_from:
   - /publications.html
 ---
 <small> * and <sup>✉</sup> represent co-first authors and corresponding author(s) respectively </small>
-## 2027 (3):
+## 2027 (5):
 * Chao Liu (student), **<u>Zhuochen Fan</u>**<sup>✉</sup>, Dong Wen, Gareth Tyson, Peiyuan Zong, Zeyu Luan, Guorui Xie, Yong Jiang, Mingwei Xu, Qing Li<sup>✉</sup>. Prometheus: A Heterogeneous Collaborative System for High-Throughput Encrypted Traffic Analysis. *2027 European Conference on Computer Systems (EuroSys, One of the "Big Three" Systems Conferences, alongside OSDI and SOSP, CCF-A).* [[PDF]](../files/Prometheus_EuroSys'27.pdf)
 
 * Boyan Wang\* (student), **<u>Zhuochen Fan</u>\***<sup>✉</sup>, Dayu Wang, Fangcheng Fu, Jiarui Guo, Zeyu Luan, Lei Zou, Qing Li, Tong Yang. Crane: An Accurate and Scalable Neural Sketch for Graph Stream Summarization. *2027 ACM SIGMOD/PODS International Conference on Management of Data (SIGMOD, Top #1 Conference in Databases, CCF-A).* [[PDF]](../files/Crane_SIGMOD'27.pdf)
 
 * Jiarui Guo, Feiyu Wang, **<u>Zhuochen Fan</u>**<sup>✉</sup>, Tong Yang<sup>✉</sup>, Xiaolin Wang. Near-Optimal Per-Key Streaming Quantile Estimation. *2027 ACM SIGMOD/PODS International Conference on Management of Data (SIGMOD, Top #1 Conference in Databases, CCF-A).* [[PDF]](../files/KLL-Polymer.pdf) [[HTML]](https://dl.acm.org/doi/10.1145/3837118)
+
+* Haifeng Suo (student), Qi Zhang, Yifan Wang<sup>✉</sup>, **<u>Zhuochen Fan</u>**<sup>✉</sup>. BEACON: Boundary Expansion with Calibrated Denoising for Imbalanced Graph Anomaly Detection. *2027 41st AAAI Conference on Artificial Intelligence (AAAI, CCF-A).*
+
+* Zhen Qian (student), Wenjie Wang, Qi Zhang, Wei Ju, **<u>Zhuochen Fan</u>**<sup>✉</sup>, Yifan Wang<sup>✉</sup>. LEPA: LLM-Efficient Preference Alignment for Text-Attributed Graph Anomaly Detection. *2027 41st AAAI Conference on Artificial Intelligence (AAAI, CCF-A).*
 
 ## 2026 (14):
 * Qinshan Zhang (student), Shipeng Guo, Xuantai Wu, Bin Chen<sup>✉</sup>, **<u>Zhuochen Fan</u>**<sup>✉</sup>, Yong Jiang, Shu-Tao Xia, Qing Li. From Generation to Restoration: Residual Diffusion for Neural Channel Decoding. *The 40th Annual Conference on Neural Information Processing Systems (NeurIPS, One of the "Big Three" AI Conferences, CCF-A).* [[PDF]](../files/ChRes-DM.pdf)
