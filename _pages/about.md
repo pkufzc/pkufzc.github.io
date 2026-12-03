@@ -32,7 +32,7 @@ My research lies at the intersection of data management, networked systems, and 
 - [08/2026]**(Paper)**: `AnchorKV` is accepted by **EMNLP'26**.
 - [08/2026]**(Paper)**: `SparkAlign` is accepted by **CIKM'26**.
 - [06/2026]**(Paper)**: `OOP` is accepted by **SIGCOMM'26**.
-- [06/2026]**(Paper)**: `TrainSketch` is accepted by **SIGCOMM'26 NAIC**.
+- [06/2026]**(Paper)**: `TrainSketch` is accepted by **SIGCOMM NAIC'26**.
 - [06/2026]**(Paper)**: `KLL-Polymer` is accepted by **SIGMOD'27**.
 - [05/2026]**(Paper)**: `Gryphon` is accepted by **SIGCOMM'26**.
 - [05/2026]**(Paper)**: `UTFormer` is accepted by **TIFS**.
