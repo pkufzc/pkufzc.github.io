@@ -18,10 +18,10 @@ redirect_from:
   - Research on Key Algorithms and Applications of New Pattern Detection for High-Speed Data Streams, supported by *China Postdoctoral Science Foundation (Special Program)*, 2023.06 - 2025.02, **Principal Investigator**. 【主持中国博士后科学基金第5批站前特别资助（全国资助400人）】
 
 ## Awards:
-- Outstanding Doctoral Dissertation Award, China Computer Federation (CCF) Data Governance Development Committee (4 recipients), 2026 [[Announcement](https://mp.weixin.qq.com/s/T2Ote84EEyFqPrH6y7n4eA)]【入选中国计算机学会博士学位论文激励计划（数发委推荐）（总共4人）】
+- Outstanding Doctoral Dissertation Award, China Computer Federation (CCF) Data Governance Development Committee (4 recipients), 2026 [Announcement](https://mp.weixin.qq.com/s/T2Ote84EEyFqPrH6y7n4eA)【入选中国计算机学会博士学位论文激励计划（数发委推荐）（总共4人）】
 - Outstanding Doctoral Dissertation Award, Chinese Institute of Electronics (CIE) Blockchain Branch (4 recipients), 2025【入选中国电子学会（区块链分会）博士学位论文激励计划（总共2人）】
 
-## Academic Service
+## Academic Service:
 
 <!-- 待特刊正式公示后取消此段注释
 * **Editorial Service**
