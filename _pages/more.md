@@ -39,7 +39,7 @@ redirect_from:
   * SCIENCE CHINA Information Sciences (SCIS)
   * Frontiers of Computer Science (FCS)
 * **Society Service & Memberships**
-  * Executive Committee Member, Technical Committee on Network and System Security, China Computer Federation (CCF)【中国计算机学会，网络与系统安全专业委员会执行委员】
+  * Executive Committee Member, Technical Committee on Network and System Security, China Computer Federation (CCF)【中国计算机学会，网络与系统安全专业委员会，执行委员】
   * Senior Member, China Institute of Communications (CIC)【中国通信学会，高级会员】
   * Member, ACM
   * Member, IEEE
