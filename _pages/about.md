@@ -40,6 +40,8 @@ My research lies at the intersection of data management, networked systems, and 
 - [04/2026]**(Paper)**: `AT-Cache` is accepted by **ICDCS'26**.
 - [04/2026]**(Paper)**: `KaleidoScope` is accepted by **TC**.
 - [01/2026]**(Paper)**: `TZPP` is accepted by **ICRA'26**.
+<details>
+<summary style="cursor: pointer; font-weight: bold; color: #0366d6;">More (Show older news)</summary>
 - [12/2025]**(Paper)**: `HeatCache` is accepted by **INFOCOM'26**.
 - [11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.
 - [11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.
@@ -77,6 +79,7 @@ My research lies at the intersection of data management, networked systems, and 
 - [06/2022]**(Paper)**: `SHE` is accepted by **ICPP'22**.
 - [12/2021]**(Paper)**: `IDCam` is accepted by **WCNC'22**.
 - [11/2021]**(Paper)**: `PeriodicSketch (conference version)` is accepted by **ICDE'22**.
+</details>
 
 ## Selected Publications: ([Full Publications](/publications/))
 - **[EuroSys 2027]** Chao Liu (student), **Zhuochen Fan**, Dong Wen, Gareth Tyson, Peiyuan Zong, Zeyu Luan, Guorui Xie, Yong Jiang, Mingwei Xu, Qing Li. Prometheus: A Heterogeneous Collaborative System for High-Throughput Encrypted Traffic Analysis. *2027 European Conference on Computer Systems (EuroSys).* `CCF-A`
