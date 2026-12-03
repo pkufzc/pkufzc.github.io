@@ -43,7 +43,7 @@ My research lies at the intersection of data management, networked systems, and 
 <details>
 <summary style="cursor: pointer; font-weight: bold; color: #0366d6;">More (Show older news)</summary>
 <ul>
-<li>[12/2025]<b>(Paper)<b>: <code>HeatCache</code> is accepted by <b>INFOCOM'26<b>.</li>
+<li>[12/2025]<b>(Paper)</b>: <code>HeatCache</code> is accepted by <b>INFOCOM'26</b>.</li>
 <li>[11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.</li>
 <li>[11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.</li>
 <li>[11/2025]**(Paper)**: `RatioSketch` is accepted by **AAAI'26**.</li>
