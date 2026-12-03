@@ -18,23 +18,31 @@ redirect_from:
   - Research on Key Algorithms and Applications of New Pattern Detection for High-Speed Data Streams, supported by *China Postdoctoral Science Foundation (Special Program)*, 2023.06 - 2025.02, **Principal Investigator**. 【主持中国博士后科学基金第5批站前特别资助（全国资助400人）】
 
 ## Awards:
-- Outstanding Doctoral Dissertation Award, China Computer Federation (CCF) Data Governance Development Committee【[入选中国计算机学会博士学位论文激励计划（数发委推荐）（总共4人）](https://mp.weixin.qq.com/s/T2Ote84EEyFqPrH6y7n4eA)】
-- Outstanding Doctoral Dissertation Award, Chinese Institute of Electronics (CIE) Blockchain Branch【入选中国电子学会（区块链分会）博士学位论文激励计划（总共2人）】
+- Outstanding Doctoral Dissertation Award, China Computer Federation (CCF) Data Governance Development Committee (4 recipients), 2026 【入选中国计算机学会博士学位论文激励计划（数发委推荐）（总共4人）】[[Announcement](https://mp.weixin.qq.com/s/T2Ote84EEyFqPrH6y7n4eA)]
+- Outstanding Doctoral Dissertation Award, Chinese Institute of Electronics (CIE) Blockchain Branch (4 recipients), 2025【入选中国电子学会（区块链分会）博士学位论文激励计划（总共2人）】
 
-## Academic Services:
-<small>I have been invited to serve as a reviewer and PC member for top-tier conferences and journals, and remain open to future invitations for similar or expanded roles, including area chair, senior PC member, and editorial positions.</small>
-  - **Program Committee:**
-      - [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/), [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)
-  - **Reviewer:** 
-      - [ACM KDD 2026](https://kdd2026.kdd.org/)
-      - [ACM Computing Surveys](https://dl.acm.org/journal/csur)
-      - [SCIENCE CHINA Information Sciences (SCIS)](https://link.springer.com/journal/11432)
-      - [IEEE Transactions on Cloud Computing (TCC)](https://ieeexplore.ieee.org/xpl/topAccessedArticles.jsp?punumber=6245519)
-      - [The Journal of Supercomputing](https://link.springer.com/journal/11227)
-      - [IEEE Transactions on Consumer Electronics](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=30)
-      - [Frontiers of Computer Science (FCS)](https://journal.hep.com.cn/fcs/EN/2095-2228/home.shtml)
-- 中国计算机学会（CCF）网络与系统安全专业委员会执行委员
-- 中国通信学会（CIC）高级会员
+## Academic Service
+
+<!-- 待特刊正式公示后取消此段注释
+* **Editorial Service**
+  * Co-Guest Editor, *Knowledge and Information Systems (KAIS)*, Special Issue on [Topic]
+-->
+* **Program Committee**
+  * AAAI (2026, 2027)
+* **Conference Reviewer**
+  * ACM SIGKDD (2026)
+  * TheWebConf / WWW (2027)
+  * ICLR (2027)
+* **Journal Reviewer**
+  * ACM Computing Surveys (CSUR)
+  * IEEE Transactions on Cloud Computing (TCC)
+  * SCIENCE CHINA Information Sciences (SCIS)
+  * Frontiers of Computer Science (FCS)
+* **Society Service & Memberships**
+  * Executive Committee Member, Technical Committee on Network and System Security, China Computer Federation (CCF)【中国计算机学会，网络与系统安全专业委员会执行委员】
+  * Senior Member, China Institute of Communications (CIC)【中国通信学会，高级会员】
+  * Member, ACM
+  * Member, IEEE
 
 <!--
 ## Work Experiences:
