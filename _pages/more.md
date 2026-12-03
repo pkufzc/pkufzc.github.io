@@ -19,7 +19,7 @@ redirect_from:
 
 ## Awards:
 - Outstanding Doctoral Dissertation Award, China Computer Federation (CCF) Data Governance Development Committee (4 recipients), 2026 [[Announcement]](https://mp.weixin.qq.com/s/T2Ote84EEyFqPrH6y7n4eA)【入选中国计算机学会博士学位论文激励计划（数发委推荐）（总共4人）】
-- Outstanding Doctoral Dissertation Award, Chinese Institute of Electronics (CIE) Blockchain Branch (4 recipients), 2025【入选中国电子学会（区块链分会）博士学位论文激励计划（总共2人）】
+- Outstanding Doctoral Dissertation Award, Chinese Institute of Electronics (CIE) Blockchain Branch (2 recipients), 2025【入选中国电子学会（区块链分会）博士学位论文激励计划（总共2人）】
 
 ## Academic Service:
 
