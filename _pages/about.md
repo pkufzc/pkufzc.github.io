@@ -19,8 +19,6 @@ My research lies at the intersection of data management, networked systems, and 
 - <span style="color: #1f6feb; font-weight: bold;">【招生中】长期招收科研实习生（本科生/硕士生），表现优异者：本科生可推免清华/北大/北邮/中大，硕士生可提前锁定北邮/中大普博名额，欢迎同学们联系！</span>
 - 【已招满】现招收2027年秋季入学的“鹏城国家实验室-中山大学”联合培养博士研究生（由中大颁发学位/毕业证书），欢迎同学们联系！
 - 【已招满】现招收2027年秋季入学的“鹏城国家实验室-北京邮电大学”联合培养博士研究生（由北邮颁发学位/毕业证书），欢迎同学们联系！
-- 【已招满】现招收2026年秋季入学的“鹏城国家实验室-北京邮电大学”联合培养博士研究生（由北邮颁发学位/毕业证书），招生简章请点击[这里](https://yzw.pcl.ac.cn/home/homeDetail/detail?id=1946152383544987650&detailId=1996105379041251330)，欢迎同学们联系！
-- 【已招满】现招收2026年秋季入学的“鹏城国家实验室-中山大学”联合培养博士研究生（由中大颁发学位/毕业证书），招生简章请点击[这里](https://yzw.pcl.ac.cn/home/homeDetail/detail?id=1946152383544987650&detailId=1981174348974657537)，欢迎同学们联系！
 
 ## News
 - [12/2026]**(Paper)**: `BEACON` is accepted by **AAAI'27**.
@@ -87,6 +85,7 @@ My research lies at the intersection of data management, networked systems, and 
 - **[EuroSys 2027]** Chao Liu (student), **Zhuochen Fan**, Dong Wen, Gareth Tyson, Peiyuan Zong, Zeyu Luan, Guorui Xie, Yong Jiang, Mingwei Xu, Qing Li. Prometheus: A Heterogeneous Collaborative System for High-Throughput Encrypted Traffic Analysis. *2027 European Conference on Computer Systems (EuroSys).* `CCF-A`
 - **[SIGMOD 2027]** Boyan Wang (student), **Zhuochen Fan**, Dayu Wang, Fangcheng Fu, Jiarui Guo, Zeyu Luan, Lei Zou, Qing Li, Tong Yang. Crane: An Accurate and Scalable Neural Sketch for Graph Stream Summarization. *2027 ACM SIGMOD/PODS International Conference on Management of Data (SIGMOD).* `CCF-A`
 - **[SIGMOD 2027]** Jiarui Guo, Feiyu Wang, **Zhuochen Fan**, Tong Yang, Xiaolin Wang. Near-Optimal Per-Key Streaming Quantile Estimation. *2027 ACM SIGMOD/PODS International Conference on Management of Data (SIGMOD).* `CCF-A`
+- **[NeurIPS 2026]** Qinshan Zhang (student), Shipeng Guo, Xuantai Wu, Bin Chen, **Zhuochen Fan**, Yong Jiang, Shu-Tao Xia, Qing Li. From Generation to Restoration: Residual Diffusion for Neural Channel Decoding. *The 40th Annual Conference on Neural Information Processing Systems.* `CCF-A`
 - **[SIGKDD 2026]** **Zhuochen Fan**, Zhongxian Liang, Zirui Liu, Dayu Wang, Dong Wen, Wenjun Li, Tong Yang, Yuzhou Liu, Weizhe Zhang. PBSketch: Finding Periodic Burst Items in Data Streams. *2026 ACM SIGKDD Conference on Knowledge Discovery and Data Mining (SIGKDD).* `CCF-A`
 - **[AAAI 2026]** Mengbo Wang (student), **Zhuochen Fan**, Dayu Wang, Guorui Xie, Qing Li, Zeyu Luan, Yong Jiang, Tong Yang, Mingwei Xu. RatioSketch: Towards More Accurate Frequency Estimation in Data Streams via a Lightweight Neural Network. *2026 40th AAAI Conference on Artificial Intelligence (AAAI).* `CCF-A`
 - **[TKDE 2025]** **Zhuochen Fan**, Ruixin Wang, Zihan Jiang, Ruwen Zhang, Tong Yang, Sha Wang, Yuhan Wu, Ruijie Miao, Kaicheng Yang, Bin Cui. SandwichSketch: A More Accurate Sketch for Frequent Object Mining in Data Streams. *IEEE Transactions on Knowledge and Data Engineering (TKDE).* `CCF-A`
