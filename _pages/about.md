@@ -56,7 +56,7 @@ My research lies at the intersection of data management, networked systems, and 
 - [08/2024]**(Funding)**: Awarded the Young Scientists Fund of National Natural Science Foundation of China (NSFC).
 - [08/2024]**(Paper)**: `SteadySketch (journal version)` is accepted by **ToN**.
 - [07/2024]**(Paper)**: `REncoder` is accepted by **VLDBJ**.
-- [06/2024]**(Funding)**: Awarded General Program of China Postdoctoral Science Foundation.
+- [06/2024]**(Funding)**: Awarded the General Program of China Postdoctoral Science Foundation.
 - [04/2024]**(Funding)**: Awarded the Clinical Medicine plus X-Youth Special Fund of Peking University.
 - [04/2024]**(Paper)**: `VisionEmbedder` is accepted by **ICDE'24**.
 - [04/2024]**(Paper)**: `M4 (conference version)` is accepted by **ICDE'24**.
