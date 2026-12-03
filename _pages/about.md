@@ -42,8 +42,8 @@ My research lies at the intersection of data management, networked systems, and 
 - [01/2026]**(Paper)**: `TZPP` is accepted by **ICRA'26**.
 <details>
 <summary style="cursor: pointer; font-weight: bold; color: #0366d6;">More (Show older news)</summary>
-<ul markdown="1">
-<li>[12/2025]**(Paper)**: `HeatCache` is accepted by **INFOCOM'26**.</li>
+<ul>
+<li>[12/2025]<b>(Paper)<b>: <code>HeatCache</code> is accepted by <b>INFOCOM'26<b>.</li>
 <li>[11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.</li>
 <li>[11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.</li>
 <li>[11/2025]**(Paper)**: `RatioSketch` is accepted by **AAAI'26**.</li>
