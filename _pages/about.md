@@ -42,43 +42,45 @@ My research lies at the intersection of data management, networked systems, and 
 - [01/2026]**(Paper)**: `TZPP` is accepted by **ICRA'26**.
 <details>
 <summary style="cursor: pointer; font-weight: bold; color: #0366d6;">More (Show older news)</summary>
-- [12/2025]**(Paper)**: `HeatCache` is accepted by **INFOCOM'26**.
-- [11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.
-- [11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.
-- [11/2025]**(Paper)**: `RatioSketch` is accepted by **AAAI'26**.
-- [10/2025]**(Award)**: Awarded the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.
-- [08/2025]**(Paper)**: `SandwichSketch` is accepted by **TKDE**.
-- [04/2025]**(Funding)**: Awarded the Basic and Frontier Research Project of Pengcheng Laboratory.
-- [04/2025]**(Paper)**: `UniTE` is accepted by **IWQoS'25**.
-- [04/2025]**(Paper)**: `WisePIFinder` is accepted by **IWQoS'25**.
-- [04/2025]**(Paper)**: `Minos` is accepted by **USENIX ATC'25**.
-- [04/2025]**(Paper)**: `M4 (journal version)` is accepted by **TKDE**.
-- [11/2024]**(Paper)**: `CuckooDuo` is accepted by **ICDE'25**.
-- [11/2024]**(Paper)**: `CuckooGraph (conference version)` is accepted by **ICDE'25**.
-- [08/2024]**(Funding)**: Awarded the Young Scientists Fund of National Natural Science Foundation of China (NSFC).
-- [08/2024]**(Paper)**: `SteadySketch (journal version)` is accepted by **ToN**.
-- [07/2024]**(Paper)**: `REncoder` is accepted by **VLDBJ**.
-- [06/2024]**(Funding)**: Awarded the General Program of China Postdoctoral Science Foundation.
-- [04/2024]**(Funding)**: Awarded the Clinical Medicine plus X-Youth Special Fund of Peking University.
-- [04/2024]**(Paper)**: `VisionEmbedder` is accepted by **ICDE'24**.
-- [04/2024]**(Paper)**: `M4 (conference version)` is accepted by **ICDE'24**.
-- [12/2023]**(Funding)**: Awarded the Postdoctoral Fellowship Program of China Postdoctoral Science Foundation.
-- [07/2023]**(Funding)**: Awarded the Special Program of China Postdoctoral Science Foundation.
-- [07/2023]**(Paper)**: `BurstBalancer (journal version)` is accepted by **TPDS**.
-- [05/2023]**(Paper)**: `OneSketch` is accepted by **TKDE**.
-- [04/2023]**(Paper)**: `PISketch (journal version)` is accepted by **ToN**.
-- [03/2023]**(Paper)**: `SteadySketch (conference version)` is accepted by **IWQoS'23**.
-- [02/2023]**(Paper)**: `X-Sketch` is accepted by **ICDE'23**.
-- [01/2023]**(Paper)**: `SSA` is accepted by **TIM**.
-- [11/2022]**(Degree)**: Successfully passed the doctoral dissertation defense.
-- [11/2022]**(Paper)**: `HoppingSketch` is accepted by **TKDE**.
-- [09/2022]**(Paper)**: `CAT-Sync` is accepted by **RTSS'22**.
-- [08/2022]**(Paper)**: A paper on the `theoretical optimization of Bloom filter` is accepted by **TKDE**.
-- [07/2022]**(Paper)**: `BurstBalancer (conference version)` is accepted by **ICNP'22**.
-- [06/2022]**(Paper)**: `PISketch (conference version)` is accepted by **SIGCOMM FFSPIN'22**.
-- [06/2022]**(Paper)**: `SHE` is accepted by **ICPP'22**.
-- [12/2021]**(Paper)**: `IDCam` is accepted by **WCNC'22**.
-- [11/2021]**(Paper)**: `PeriodicSketch (conference version)` is accepted by **ICDE'22**.
+<ul>
+<li>[12/2025]**(Paper)**: `HeatCache` is accepted by **INFOCOM'26**.<li>
+<li>[11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.</li>
+<li>[11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.</li>
+<li>[11/2025]**(Paper)**: `RatioSketch` is accepted by **AAAI'26**.</li>
+<li>[10/2025]**(Award)**: Awarded the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.</li>
+<li>[08/2025]**(Paper)**: `SandwichSketch` is accepted by **TKDE**.</li>
+<li>[04/2025]**(Funding)**: Awarded the Basic and Frontier Research Project of Pengcheng Laboratory.</li>
+<li>[04/2025]**(Paper)**: `UniTE` is accepted by **IWQoS'25**.</li>
+<li>[04/2025]**(Paper)**: `WisePIFinder` is accepted by **IWQoS'25**.</li>
+<li>[04/2025]**(Paper)**: `Minos` is accepted by **USENIX ATC'25**.</li>
+<li>[04/2025]**(Paper)**: `M4 (journal version)` is accepted by **TKDE**.</li>
+<li>[11/2024]**(Paper)**: `CuckooDuo` is accepted by **ICDE'25**.</li>
+<li>[11/2024]**(Paper)**: `CuckooGraph (conference version)` is accepted by **ICDE'25**.</li>
+<li>[08/2024]**(Funding)**: Awarded the Young Scientists Fund of National Natural Science Foundation of China (NSFC).</li>
+<li>[08/2024]**(Paper)**: `SteadySketch (journal version)` is accepted by **ToN**.</li>
+<li>[07/2024]**(Paper)**: `REncoder` is accepted by **VLDBJ**.</li>
+<li>[06/2024]**(Funding)**: Awarded the General Program of China Postdoctoral Science Foundation.</li>
+<li>[04/2024]**(Funding)**: Awarded the Clinical Medicine plus X-Youth Special Fund of Peking University.</li>
+<li>[04/2024]**(Paper)**: `VisionEmbedder` is accepted by **ICDE'24**.</li>
+<li>[04/2024]**(Paper)**: `M4 (conference version)` is accepted by **ICDE'24**.</li>
+<li>[12/2023]**(Funding)**: Awarded the Postdoctoral Fellowship Program of China Postdoctoral Science Foundation.</li>
+<li>[07/2023]**(Funding)**: Awarded the Special Program of China Postdoctoral Science Foundation.</li>
+<li>[07/2023]**(Paper)**: `BurstBalancer (journal version)` is accepted by **TPDS**.</li>
+<li>[05/2023]**(Paper)**: `OneSketch` is accepted by **TKDE**.</li>
+<li>[04/2023]**(Paper)**: `PISketch (journal version)` is accepted by **ToN**.</li>
+<li>[03/2023]**(Paper)**: `SteadySketch (conference version)` is accepted by **IWQoS'23**.</li>
+<li>[02/2023]**(Paper)**: `X-Sketch` is accepted by **ICDE'23**.</li>
+<li>[01/2023]**(Paper)**: `SSA` is accepted by **TIM**.</li>
+<li>[11/2022]**(Degree)**: Successfully passed the doctoral dissertation defense.</li>
+<li>[11/2022]**(Paper)**: `HoppingSketch` is accepted by **TKDE**.</li>
+<li>[09/2022]**(Paper)**: `CAT-Sync` is accepted by **RTSS'22**.</li>
+<li>[08/2022]**(Paper)**: A paper on the `theoretical optimization of Bloom filter` is accepted by **TKDE**.</li>
+<li>[07/2022]**(Paper)**: `BurstBalancer (conference version)` is accepted by **ICNP'22**.</li>
+<li>[06/2022]**(Paper)**: `PISketch (conference version)` is accepted by **SIGCOMM FFSPIN'22**.</li>
+<li>[06/2022]**(Paper)**: `SHE` is accepted by **ICPP'22**.</li>
+<li>[12/2021]**(Paper)**: `IDCam` is accepted by **WCNC'22**.</li>
+<li>[11/2021]**(Paper)**: `PeriodicSketch (conference version)` is accepted by **ICDE'22**.</li>
+</ul>
 </details>
 
 ## Selected Publications: ([Full Publications](/publications/))
