@@ -25,7 +25,7 @@ My research lies at the intersection of data management, networked systems, and 
 ## News: 
 - [12/2026]**(Paper)**: `BEACON` is accepted by **AAAI'27**.
 - [12/2026]**(Paper)**: `LEPA` is accepted by **AAAI'27**.
-- [11/2026]**(Award)**: Win the Outstanding Doctoral Dissertation Award of China Computer Federation (CCF) Data Governance Development Committee.
+- [11/2026]**(Award)**: Awarded the Outstanding Doctoral Dissertation Award of China Computer Federation (CCF) Data Governance Development Committee.
 - [09/2026]**(Paper)**: `ChRes-DM` is accepted by **NeurIPS'26**.
 - [09/2026]**(Paper)**: `Prometheus` is accepted by **EuroSys'27**.
 - [09/2026]**(Paper)**: `Crane` is accepted by **SIGMOD'27**.
@@ -44,24 +44,24 @@ My research lies at the intersection of data management, networked systems, and 
 - [11/2025]**(Paper)**: `DP4C` is accepted by **TCAD**.
 - [11/2025]**(Paper)**: `PBSketch` is accepted by **SIGKDD'26**.
 - [11/2025]**(Paper)**: `RatioSketch` is accepted by **AAAI'26**.
-- [10/2025]**(Award)**: Win the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.
+- [10/2025]**(Award)**: Awarded the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.
 - [08/2025]**(Paper)**: `SandwichSketch` is accepted by **TKDE**.
-- [04/2025]**(Funding)**: Win the the Basic and Frontier Research Project of PCL.
+- [04/2025]**(Funding)**: Awarded the Basic and Frontier Research Project of Pengcheng Laboratory.
 - [04/2025]**(Paper)**: `UniTE` is accepted by **IWQoS'25**.
 - [04/2025]**(Paper)**: `WisePIFinder` is accepted by **IWQoS'25**.
 - [04/2025]**(Paper)**: `Minos` is accepted by **USENIX ATC'25**.
 - [04/2025]**(Paper)**: `M4 (journal version)` is accepted by **TKDE**.
 - [11/2024]**(Paper)**: `CuckooDuo` is accepted by **ICDE'25**.
 - [11/2024]**(Paper)**: `CuckooGraph (conference version)` is accepted by **ICDE'25**.
-- [08/2024]**(Funding)**: Win Young Scientists Fund of National Natural Science Foundation of China.
+- [08/2024]**(Funding)**: Awarded the Young Scientists Fund of National Natural Science Foundation of China (NSFC).
 - [08/2024]**(Paper)**: `SteadySketch (journal version)` is accepted by **ToN**.
 - [07/2024]**(Paper)**: `REncoder` is accepted by **VLDBJ**.
-- [06/2024]**(Funding)**: Win General Program of China Postdoctoral Science Foundation.
-- [04/2024]**(Funding)**: Win Clinical Medicine plus X-Youth Special Fund of Peking University.
+- [06/2024]**(Funding)**: Awarded General Program of China Postdoctoral Science Foundation.
+- [04/2024]**(Funding)**: Awarded the Clinical Medicine plus X-Youth Special Fund of Peking University.
 - [04/2024]**(Paper)**: `VisionEmbedder` is accepted by **ICDE'24**.
 - [04/2024]**(Paper)**: `M4 (conference version)` is accepted by **ICDE'24**.
-- [12/2023]**(Funding)**: Win Postdoctoral Fellowship Program of China Postdoctoral Science Foundation.
-- [07/2023]**(Funding)**: Win Special Program of China Postdoctoral Science Foundation.
+- [12/2023]**(Funding)**: Awarded the Postdoctoral Fellowship Program of China Postdoctoral Science Foundation.
+- [07/2023]**(Funding)**: Awarded the Special Program of China Postdoctoral Science Foundation.
 - [07/2023]**(Paper)**: `BurstBalancer (journal version)` is accepted by **TPDS**.
 - [05/2023]**(Paper)**: `OneSketch` is accepted by **TKDE**.
 - [04/2023]**(Paper)**: `PISketch (journal version)` is accepted by **ToN**.
