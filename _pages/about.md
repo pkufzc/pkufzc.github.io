@@ -47,7 +47,7 @@ My research lies at the intersection of data management, networked systems, and 
 <li>[11/2025]<b>(Paper)</b>: <code>DP4C</code> is accepted by <b>TCAD</b>.</li>
 <li>[11/2025]<b>(Paper)</b>: <code>PBSketch</code> is accepted by <b>SIGKDD'26</b>.</li>
 <li>[11/2025]<b>(Paper)</b>: <code>RatioSketch</code> is accepted by <b>AAAI'26</b>.</li>
-<li>[10/2025]<b>(Award)*</b>: Awarded the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.</li>
+<li>[10/2025]<b>(Award)</b>: Awarded the Outstanding Doctoral Dissertation Award of Chinese Institute of Electronics (CIE) Blockchain Branch.</li>
 <li>[08/2025]<b>(Paper)</b>: <code>SandwichSketch</code> is accepted by <b>TKDE</b>.</li>
 <li>[04/2025]<b>(Funding)</b>: Awarded the Basic and Frontier Research Project of Pengcheng Laboratory.</li>
 <li>[04/2025]<b>(Paper)</b>: <code>UniTE</code> is accepted by <b>IWQoS'25</b>.</li>
