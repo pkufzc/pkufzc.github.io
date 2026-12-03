@@ -74,7 +74,7 @@ My research lies at the intersection of data management, networked systems, and 
 <li>[11/2022]<b>(Degree)</b>: Successfully passed the doctoral dissertation defense.</li>
 <li>[11/2022]<b>(Paper)</b>: <code>HoppingSketch</code> is accepted by <b>TKDE</b>.</li>
 <li>[09/2022]<b>(Paper)</b>: <code>CAT-Sync</code> is accepted by <b>RTSS'22</b>.</li>
-<li>[08/2022]<b>(Paper)</b>: A paper on the `theoretical optimization of Bloom filter` is accepted by <b>TKDE</b>.</li>
+<li>[08/2022]<b>(Paper)</b>: A paper on the <code>theoretical optimization of Bloom filter</code> is accepted by <b>TKDE</b>.</li>
 <li>[07/2022]<b>(Paper)</b>: <code>BurstBalancer (conference version)</code> is accepted by <b>ICNP'22</b>.</li>
 <li>[06/2022]<b>(Paper)</b>: <code>PISketch (conference version)</code> is accepted by <b>SIGCOMM FFSPIN'22</b>.</li>
 <li>[06/2022]<b>(Paper)</b>: <code>SHE</code> is accepted by <b>ICPP'22</b>.</li>
