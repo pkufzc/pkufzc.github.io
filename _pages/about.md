@@ -21,6 +21,8 @@ My research lies at the intersection of data management, networked systems, and 
 - 【已招满】现招收2027年秋季入学的“鹏城国家实验室-北京邮电大学”联合培养博士研究生（由北邮颁发学位/毕业证书），欢迎同学们联系！
 
 ## News
+- [12/2026]**(Paper)**: `CoCache` is accepted by **INFOCOM'27**.
+- [12/2026]**(Paper)**:  A paper on timescale-aware two-level scheduling for geo-distributed data centers is accepted by **INFOCOM'27**.
 - [12/2026]**(Paper)**: `BEACON` is accepted by **AAAI'27**.
 - [12/2026]**(Paper)**: `LEPA` is accepted by **AAAI'27**.
 - [11/2026]**(Award)**: Awarded the Outstanding Doctoral Dissertation Award of China Computer Federation (CCF) Data Governance Development Committee.
