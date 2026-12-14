@@ -13,7 +13,7 @@ redirect_from:
 
 * Zeyu Luan, Xuantao Yang, Lei Guo, **<u>Zhuochen Fan</u>**, Qing Li. Timescale-Aware Compute-Intensive Workload Scheduling across Geo-Distributed Data Centers. *2027 IEEE International Conference on Computer Communications (INFOCOM, CCF-A).*
 
-* Haifeng Suo (student), **<u>Zhuochen Fan</u>\***, Qi Zhang, Yifan Wang. BEACON: Boundary Expansion with Calibrated Denoising for Imbalanced Graph Anomaly Detection. *2027 41st AAAI Conference on Artificial Intelligence (AAAI, CCF-A).*
+* Haifeng Suo\* (student), **<u>Zhuochen Fan</u>\***, Qi Zhang, Yifan Wang. BEACON: Boundary Expansion with Calibrated Denoising for Imbalanced Graph Anomaly Detection. *2027 41st AAAI Conference on Artificial Intelligence (AAAI, CCF-A).*
 
 * Zhen Qian (student), Wenjie Wang, Qi Zhang, Wei Ju, **<u>Zhuochen Fan</u>**<sup>✉</sup>, Yifan Wang<sup>✉</sup>. LEPA: LLM-Efficient Preference Alignment for Text-Attributed Graph Anomaly Detection. *2027 41st AAAI Conference on Artificial Intelligence (AAAI, CCF-A).*
 
